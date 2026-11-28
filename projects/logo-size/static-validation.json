@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-29",
+  "html": 1,
+  "themes": 2,
+  "pageVariants": 10,
+  "logoVariants": 6,
+  "embeddedAssets": 363,
+  "fontFiles": 18,
+  "externalDependencies": 0,
+  "buildIntegration": {
+    "passed": 10,
+    "failed": 0
+  },
+  "sourceSha256": "51a335fd00d2bab9772e9341bf09a3a24cf6724dcdc7bba15292d80cc7f41d39"
+}

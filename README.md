@@ -24,3 +24,7 @@ python3 -m http.server 8080 --directory _site
 ```
 
 需要Python3和Node.js，`_site`必须是全新目录。
+
+## LOGO尺寸评选
+
+[打开浅深色五页预览](https://icypoint2025.github.io/supernode-platform-research/logo-size/)。页面位于 `projects/logo-size/`，包含两套主题和六种LOGO组合，保留原始CSS尺寸，可离线下载；浏览器缩放设为100%。

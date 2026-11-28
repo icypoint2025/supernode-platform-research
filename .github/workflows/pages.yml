@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'projects/supernode-report/**'
+      - 'projects/logo-size/**'
       - 'tools/validate_site.py'
       - '.github/workflows/pages.yml'
   workflow_dispatch:
@@ -27,7 +28,9 @@ jobs:
     steps:
       - uses: actions/checkout@v6
       - name: Validate published files
-        run: python3 tools/validate_site.py projects/supernode-report --stage _site
+        run: |
+          python3 tools/validate_site.py projects/supernode-report --stage _site
+          python3 tools/validate_site.py projects/logo-size --stage _site/logo-size
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
