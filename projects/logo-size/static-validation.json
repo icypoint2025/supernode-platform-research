@@ -11,13 +11,14 @@
     "placement": "right",
     "widthCssPixels": 208
   },
+  "hiddenTaskCompletionRing": true,
   "buildIntegration": {
     "passed": 10,
     "failed": 0
   },
   "browser": {
-    "passed": 71,
+    "passed": 14,
     "failed": 0
   },
-  "sourceSha256": "f1a3f999e4e18aadbf53de0737dd5665e28ecaf4cfa058c245e3f286c8e71952"
+  "sourceSha256": "79a8e89c4a3585c165899c50a2392d717a5c98a8044b4a4664c592de2c6b92d5"
 }

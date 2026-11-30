@@ -85,6 +85,10 @@
 /* 五张画板按各自原尺寸绘制，共用一层可切换尺寸的品牌区域。 */
 .preview-page { position: absolute; inset: 0 auto auto 0; width: 1440px; overflow: hidden; font-synthesis: none; }
 .preview-page[hidden] { display: none !important; }
+/* 隐藏任务总览的小环图及其说明，保留卡片和其余图表的原始布局。 */
+.preview-page[data-page="overview"] [data-node-id="2345:14839"],
+.preview-page[data-page="overview"] [data-node-id="2345:14846"],
+.preview-page[data-page="overview"] [data-node-id="2345:19198"] { display: none; }
 .preview-page > div { width: 100%; height: 100%; }
 .preview-page [data-page-link] { cursor: pointer; }
 .preview-page [data-page-link]:focus-visible { outline: 2px solid #3049eb; outline-offset: -2px; }
