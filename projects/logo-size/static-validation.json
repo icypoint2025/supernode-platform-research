@@ -9,16 +9,81 @@
   "externalDependencies": 0,
   "controls": {
     "placement": "right",
-    "widthCssPixels": 208
+    "widthCssPixels": 208,
+    "fontLabel": "logo字号",
+    "voteButtonHidden": true
   },
   "hiddenTaskCompletionRing": true,
+  "darkAppearance": {
+    "name": "中性深灰",
+    "palette": {
+      "root": "#151516",
+      "body": "#151516",
+      "sidebar": "#1b1b1d",
+      "header": "#1e1e20",
+      "card": "#232325",
+      "border": "#3b3b40",
+      "primaryText": "#ededf0",
+      "secondaryText": "#c7c7cc",
+      "metricLabelAndMeta": "#b7b7bd",
+      "headerControlBackground": "#2c2c2f",
+      "avatarBackground": "#111112",
+      "selectedBackground": "#333237",
+      "selectedText": "#bcc3ff"
+    },
+    "colorMap": {
+      "#111720": "#151516",
+      "#151c27": "#1b1b1d",
+      "#181f2b": "#1e1e20",
+      "#1b2330": "#232325",
+      "#263142": "#2c2c2f",
+      "#303c4f": "#3b3b40",
+      "#293655": "#333237",
+      "#263353": "#303034",
+      "#0c1119": "#111112",
+      "#4d5f7a": "#777780",
+      "#edf1f8": "#ededf0",
+      "#aab9cf": "#b7b7bd",
+      "#c1cbda": "#c7c7cc",
+      "#f6f6fb": "#f5f5f5",
+      "#8e9fb9": "#aaaab1",
+      "#bdcadc": "#ccccd2",
+      "#7388a8": "#98989f",
+      "#8c9eb9": "#aaaab1",
+      "#59667c": "#78787f",
+      "#415687": "#4d4b59",
+      "#354469": "#3f3d48",
+      "#d4e3ff": "#dbdbe4",
+      "#c6daff": "#d2d2dd",
+      "#f5f7fb": "#f5f5f5",
+      "#435b95": "#686672",
+      "#0f2243": "#252529",
+      "#05070b": "#070708"
+    },
+    "preservedColors": [
+      "#899cff",
+      "#bcc3ff",
+      "#3049eb",
+      "#80ddb4",
+      "#2cc27e",
+      "#feb4b1",
+      "#ec0032",
+      "#b36400",
+      "#d57a15",
+      "#00bbdf",
+      "#f65396",
+      "#e2c600",
+      "#fb911c"
+    ]
+  },
+  "derivedSvgFiles": 125,
   "buildIntegration": {
-    "passed": 10,
+    "passed": 11,
     "failed": 0
   },
   "browser": {
-    "passed": 14,
+    "passed": 12,
     "failed": 0
   },
-  "sourceSha256": "79a8e89c4a3585c165899c50a2392d717a5c98a8044b4a4664c592de2c6b92d5"
+  "sourceSha256": "6544dd40c7f9f88873a3eb9ca3b5341c9d9e71af66ef24fe028de39e58ed0a17"
 }
